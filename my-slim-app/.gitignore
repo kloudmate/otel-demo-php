@@ -1,0 +1,19 @@
+# Composer dependencies
+/vendor/
+
+# Environment files
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# PHPUnit
+/phpunit.xml
